@@ -1,0 +1,5 @@
+{
+  "name": "Squash Codes Maintenance",
+  "description": "A minimalist, Vercel-like maintenance page for Squash Codes, featuring service status monitoring and multi-language support.",
+  "requestFramePermissions": []
+}
